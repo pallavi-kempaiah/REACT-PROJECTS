@@ -19,3 +19,9 @@ A book and link tracker built in React with `localStorage` persistence:
 - **Persistent State:** Automatically saves and reloads bookmarks across browser refreshes using `localStorage`.
 - **Quick Visit:** Open saved URLs directly in a new tab.
 - **Concepts Used:** `useState` (lazy initialization), `useEffect`, object array state (`{ book, url }`), and `.map()`.
+
+## 04 — Shopping List
+A shopping list app with multi-field item objects, purchase toggling, and `localStorage` persistence:
+- **Manage Items:** Add items with name and quantity, edit both fields, toggle bought status (strikethrough), and delete entries.
+- **Persistent State:** Syncs item updates and toggle states automatically with `localStorage`.
+- **Concepts Used:** `useState` (lazy initialization), `useEffect`, boolean toggling (`!entry.bought`), `.map()`, and `.filter()`.

@@ -12,3 +12,10 @@ A simple task manager application built in React with full CRUD functionality:
 - **Update Tasks:** Edit existing tasks directly from the list.
 - **Delete Tasks:** Remove completed or unwanted tasks.
 - **Concepts Used:** `useState`, controlled inputs (`value` + `onChange`), `.map()`, and `.filter()`.
+
+## 03 — Bookmark Manager
+A book and link tracker built in React with `localStorage` persistence:
+- **Save Links:** Store book names alongside their URLs using controlled inputs.
+- **Persistent State:** Automatically saves and reloads bookmarks across browser refreshes using `localStorage`.
+- **Quick Visit:** Open saved URLs directly in a new tab.
+- **Concepts Used:** `useState` (lazy initialization), `useEffect`, object array state (`{ book, url }`), and `.map()`.

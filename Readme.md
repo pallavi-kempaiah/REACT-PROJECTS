@@ -25,3 +25,8 @@ A shopping list app with multi-field item objects, purchase toggling, and `local
 - **Manage Items:** Add items with name and quantity, edit both fields, toggle bought status (strikethrough), and delete entries.
 - **Persistent State:** Syncs item updates and toggle states automatically with `localStorage`.
 - **Concepts Used:** `useState` (lazy initialization), `useEffect`, boolean toggling (`!entry.bought`), `.map()`, and `.filter()`.
+
+## 05 Filterable Product Table
+A searchable and filterable product catalog grouped by category:
+- **Filter & Group:** Filter items by search text and stock status while grouping rows under category headers.
+- **Concepts Used:** Lifting state up, callback props, controlled text and checkbox inputs, and derived rendering.
